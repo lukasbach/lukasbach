@@ -8,7 +8,7 @@ I am a software engineer focused on frontend development. I primarily work with 
 
 I joined GitHub **13** years ago. Since then, I...
 
-- ![](./icons/star.svg) Received **2181** stars across **149** personal projects
+- ![](./icons/star.svg) Received **2182** stars across **149** personal projects
 - ![](./icons/commit.svg) Pushed **7012** commits
 - ![](./icons/issues.svg) Opened **46** issues
 - ![](./icons/pr.svg) Submitted **81** Pull Requests
